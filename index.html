@@ -72,6 +72,10 @@ button:active {
   border-bottom: 1px solid #ddd;
   padding: 18px var(--gutter);
   text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(16px, 4vw, 48px);
 }
 
 /* pure text buttons */
@@ -79,7 +83,6 @@ button:active {
   background: none;
   border: none;
   padding: 0;
-  margin-right: 34px;
   font-family: inherit;
   font-size: 18px;          /* same as paragraphs */
   cursor: pointer;
@@ -97,7 +100,6 @@ button:active {
   text-decoration: none;
   border-radius: 50px;
   padding: 4px 16px;
-  margin-left: -16px;
 }
 
 .top-nav button[data-section="works"].active {
@@ -696,6 +698,32 @@ const works = {
 `, text:"Studies of space and movement – the magazine was created for another need ('Lol'em Ipsum) and the maze is built of videos I've taken. All done with Adobe After Effects." }
 };
 
+/* ---------------- ZOOM OVERLAY (click anywhere to close) ---------------- */
+
+function openZoomOverlay() {
+  let overlay = document.getElementById("zoomOverlay");
+  if (overlay) return;
+
+  overlay = document.createElement("div");
+  overlay.id = "zoomOverlay";
+  overlay.style.position = "fixed";
+  overlay.style.inset = "0";
+  overlay.style.zIndex = "9998";
+  overlay.style.cursor = "zoom-out";
+  overlay.addEventListener("click", closeExpandedImage);
+
+  document.body.appendChild(overlay);
+}
+
+function closeExpandedImage() {
+  const expanded = document.querySelector(".canvas img.expanded");
+  if (expanded) expanded.classList.remove("expanded");
+  document.body.style.overflow = "";
+
+  const overlay = document.getElementById("zoomOverlay");
+  if (overlay) overlay.remove();
+}
+
 /* ---------------- SETUP ---------------- */
 
 const canvas = document.getElementById("canvas");
@@ -713,6 +741,9 @@ function setWork(n) {
   /* stop any playing video */
   const oldIframe = canvas.querySelector("iframe");
   if (oldIframe) oldIframe.src = "";
+
+  /* close any zoomed image */
+  closeExpandedImage();
 
   text.classList.remove("active");
 
@@ -740,13 +771,21 @@ img.loading = "lazy";
 img.decoding = "async";
 
         /* zoom toggle */
-        img.addEventListener("click", () => {
+        img.addEventListener("click", (e) => {
+          e.stopPropagation();
+
+          if (img.classList.contains("expanded")) {
+            closeExpandedImage();
+            return;
+          }
+
           document.querySelectorAll(".canvas img.expanded").forEach(i => {
-            if (i !== img) i.classList.remove("expanded");
+            i.classList.remove("expanded");
           });
 
-          img.classList.toggle("expanded");
-          document.body.style.overflow = img.classList.contains("expanded") ? "hidden" : "";
+          img.classList.add("expanded");
+          document.body.style.overflow = "hidden";
+          openZoomOverlay();
         });
 
         canvas.appendChild(img);
@@ -808,11 +847,7 @@ document.addEventListener("keydown", e => {
 
   /* ESC closes zoom */
   if (e.key === "Escape") {
-    const expanded = document.querySelector(".canvas img.expanded");
-    if (expanded) {
-      expanded.classList.remove("expanded");
-      document.body.style.overflow = "";
-    }
+    closeExpandedImage();
   }
 });
 
