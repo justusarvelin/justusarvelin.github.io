@@ -32,7 +32,7 @@
     padding: 0;
     text-align: center;
     font-size: 18px;
-    color: #888;
+    color: #000;
     letter-spacing: 0.02em;
   }
 
@@ -53,7 +53,7 @@
     z-index: 10;
     padding: 18px var(--gutter);
     font-size: 18px;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 0.5px solid #000;
     text-align: left;
   }
 
@@ -62,14 +62,14 @@
 button,
 button:visited,
 button:active {
-  color: #888;
+  color: #000;
   -webkit-appearance: none;
   appearance: none;
 }
 
  .top-nav {
   margin: 0px 0 18px;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 0.5px solid #000;
   padding: 18px var(--gutter);
   text-align: center;
   display: flex;
@@ -86,7 +86,7 @@ button:active {
   font-family: inherit;
   font-size: 18px;          /* same as paragraphs */
   cursor: pointer;
-  color: #888;
+  color: #000;
 }
 
 /* hover = bold */
@@ -103,18 +103,18 @@ button:active {
 }
 
 .top-nav button[data-section="works"].active {
-  background: #ffd1e6;
-  box-shadow: 0 0 10px 2px #ff9ec7;
+  background: #ff00ff;
+  box-shadow: 0 0 10px 2px #ff00ff;
 }
 
 .top-nav button[data-section="info"].active {
-  background: #fff6b0;
-  box-shadow: 0 0 10px 2px #ffe45e;
+  background: #ffff00;
+  box-shadow: 0 0 10px 2px #ffff00;
 }
 
 .top-nav button[data-section="djing"].active {
-  background: #c8f5c8;
-  box-shadow: 0 0 10px 2px #7fe07f;
+  background: #00ffff;
+  box-shadow: 0 0 10px 2px #00ffff;
 }
 
 
@@ -200,7 +200,7 @@ button:active {
 
   .section-divider {
     border: none;
-    border-top: 1px solid #ddd;
+    border-top: 0.5px solid #000;
     margin: 18px 0;
     width: 100vw;
     position: relative;
@@ -232,12 +232,13 @@ button:active {
   align-items: center;
   justify-content: space-between;
   font-family: inherit;
-  border: 1px solid #ddd;
+  border: 0.5px solid #000;
    border-radius: 3px;
   padding: 6px 6px;
   cursor: pointer;
   font-size: 14px;
-  color: #888;
+  color: #000;
+  background: #fff;
 }
 
 @media (max-width: 480px) {
@@ -247,7 +248,7 @@ button:active {
 }
 
   .timeline-panel {
-    border: 1px solid #ddd;
+    border: 0.5px solid #000;
     border-top: none;
     border-bottom: none;
   }
@@ -262,14 +263,14 @@ button:active {
   }
 
   .timeline-table tr {
-    border-bottom: 1px solid #ddd;
+    border-bottom: 0.5px solid #000;
   }
 
 .timeline-table td {
   font-size: 12px;
   line-height: 1.5;
   padding: 6px 6px 3px 6px;
-  color: #888;
+  color: #000;
 }
 
   .timeline-panel,
@@ -287,7 +288,7 @@ button:active {
     font-size: 18px;
     opacity: 0;
     transition: opacity 0.3s ease;
-    color: #888;
+    color: #000;
   }
 
 .work-text {
@@ -303,7 +304,7 @@ button:active {
   .controls {
     margin-bottom: 18px;
     padding-bottom: 18px;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 0.5px solid #000;
   }
 
   .controls label {
@@ -312,7 +313,7 @@ button:active {
     cursor: pointer;
     white-space: nowrap;
     display: inline-block;
-    color: #888;
+    color: #000;
   }
 
   .controls input[type="radio"] {
@@ -322,7 +323,7 @@ button:active {
     width: 14px;
     height: 14px;
     margin: 0 6px 0 0;
-    border: 1px solid #888;
+    border: 0.5px solid #000;
     border-radius: 50%;
     outline: none;
     cursor: pointer;
@@ -339,7 +340,7 @@ button:active {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: #888;
+    background: #000;
   }
 
 @media (max-width: 640px) {
@@ -372,7 +373,7 @@ button:active {
 
 .soundcloud-meta {
   font-size: 10px;
-  color: #888;
+  color: #000;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -384,7 +385,7 @@ button:active {
 <body>
 
 <div class="site-description">
- Justus Arvelin works across nightlife and graphic design, with a focus on typography and text-based narratives.
+ Justus Arvelin works at the intersection of going hard and going soft with a focus on graphic design, type and nightlife.
   Get in <a href="mailto:justus.arvelin@gmail.com">touch</a>.
   <img alt="new" src="hymiö.gif" width="225" style="margin-bottom:-6px; cursor:pointer;" onclick="alert('Have a nice day!')"/>
 </div>
@@ -425,7 +426,7 @@ button:active {
 <!-- INFO -->
 <div id="info" class="section">
   <div class="content">
-    <p>JJustus Arvelin is a graphic designer from Helsinki, Finland, working across printed matter and typography. His work is often driven by strong text-based narratives. He holds a Bachelor of Arts in Visual Communication Design from Aalto University, completed part of his studies as an exchange student at the SVA in New York, and is currently based in Lausanne, Switzerland, pursuing a Master’s in Type Design at ECAL.
+    <p>Justus Arvelin is a graphic designer from Helsinki, Finland, working across printed matter and typography. His work is often driven by strong text-based narratives. He holds a Bachelor of Arts in Visual Communication Design from Aalto University, completed part of his studies as an exchange student at the SVA in New York, and is currently based in Lausanne, Switzerland, pursuing a Master’s in Type Design at ECAL.
 <br><br>
 His work for the poetry magazine Tuli & Savu, designed together with Emma Tahvanainen, received a Vuoden Huiput award for Best Publication and was nominated at ADCE ’24 in the student design category. His poster for the Post Bar is a Bar event later received a Vuoden Huiput silver prize in Young Creatives in 2025.
 <br><br>
@@ -449,7 +450,7 @@ In addition to his commercial work, he runs a platform called No Commercial Pote
       <div id="timelinePanel" class="timeline-panel collapsed">
         <table class="timeline-table">
 <!-- UPCOMING -->
-<tr><td colspan="2" style="font-weight:bold; border-bottom:1px solid #ddd; padding-top:10px;">2026</td></tr>
+<tr><td colspan="2" style="font-weight:bold; border-bottom:0.5px solid #000; padding-top:10px;">2026</td></tr>
 <tr><td>15.08</td><td>tanner</td></tr>
 <tr><td>08.08</td><td>alkuviini</td></tr>
 <tr><td>05.08</td><td>post bar with nea2k</td></tr>
@@ -474,7 +475,7 @@ In addition to his commercial work, he runs a platform called No Commercial Pote
 
 
 <!-- 2025 -->
-<tr><td colspan="2" style="font-weight:bold; border-bottom:1px solid #ddd; padding-top:10px;">2025</td></tr>
+<tr><td colspan="2" style="font-weight:bold; border-bottom:0.5px solid #000; padding-top:10px;">2025</td></tr>
 <tr><td>27.12</td><td>kaiku with monokromatiko</td></tr>
 <tr><td>25.12</td><td>torvi, lahti</td></tr>
 <tr><td>19.12</td><td>post bar with chewchew & toshi</td></tr>
@@ -506,7 +507,7 @@ In addition to his commercial work, he runs a platform called No Commercial Pote
 <tr><td>04.01</td><td>siltanen with toshi</td></tr>
 
 <!-- 2024 -->
-<tr><td colspan="2" style="font-weight:bold; border-bottom:1px solid #ddd; padding-top:10px;">2024</td></tr>
+<tr><td colspan="2" style="font-weight:bold; border-bottom:0.5px solid #000; padding-top:10px;">2024</td></tr>
 
 <tr><td>28.12</td><td>harju8 with jaakko rintala</td></tr>
 <tr><td>27.12</td><td>kaiku with hanna ojanen & toshi</td></tr>
@@ -550,7 +551,7 @@ In addition to his commercial work, he runs a platform called No Commercial Pote
 <tr><td>06.01</td><td>post bar with toshi & dj aleksi</td></tr>
 
 <!-- 2023 -->
-<tr><td colspan="2" style="font-weight:bold; border-bottom:1px solid #ddd; padding-top:10px;">2023</td></tr>
+<tr><td colspan="2" style="font-weight:bold; border-bottom:0.5px solid #000; padding-top:10px;">2023</td></tr>
 
 <tr><td>31.12</td><td>komplex with toshi & kléo</td></tr>
 <tr><td>22.12</td><td>kbc taproom with toshi</td></tr>
@@ -592,7 +593,7 @@ In addition to his commercial work, he runs a platform called No Commercial Pote
 <tr><td>08.01</td><td>st&c</td></tr>
 
 <!-- 2022 -->
-<tr><td colspan="2" style="font-weight:bold; border-bottom:1px solid #ddd; padding-top:10px;">2022</td></tr>
+<tr><td colspan="2" style="font-weight:bold; border-bottom:0.5px solid #000; padding-top:10px;">2022</td></tr>
 
 <tr><td>17.12</td><td>private</td></tr>
 <tr><td>06.12</td><td>tanner</td></tr>
@@ -609,7 +610,7 @@ In addition to his commercial work, he runs a platform called No Commercial Pote
 <tr><td>24.03</td><td>kaiku</td></tr>
 
 <!-- 2021 -->
-<tr><td colspan="2" style="font-weight:bold; border-bottom:1px solid #ddd; padding-top:10px;">2021</td></tr>
+<tr><td colspan="2" style="font-weight:bold; border-bottom:0.5px solid #000; padding-top:10px;">2021</td></tr>
 
 <tr><td>11.12</td><td>harju8</td></tr>
 <tr><td>13.09</td><td>ida radio</td></tr>
